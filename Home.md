@@ -1,1 +1,2 @@
-Welcome to the Study-cocos2d wiki!
+## cocos2d-xについての知識がない状態から作成までに調べた事のまとめ
+
