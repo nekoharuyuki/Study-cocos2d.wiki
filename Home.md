@@ -1,2 +1,12 @@
 ## cocos2d-xについての知識がない状態から作成までに調べた事のまとめ
 
+***
+
+### Cocos2d-x
+プロジェクトで利用しているCocos2d-xというゲーム開発用フレームワークについて  
+
+* Cocos2d-xとは
+
+* 開発環境の構築
+
+* [cocos2d xでプロジェクト作成時にすること](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/cocos2d-x%E3%81%A7%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E4%BD%9C%E6%88%90%E6%99%82%E3%81%AB%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8)
