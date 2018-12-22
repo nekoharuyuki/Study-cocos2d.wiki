@@ -39,4 +39,6 @@ Cocos2d-x の特徴を以下にまとめてみました。
 ***
 
 # チュートリアル
-http://study-cocos2d-x.info/tutorial/
+http://study-cocos2d-x.info/tutorial/  
+cocos2d-xの基本的な使い方をチュートリアル形式で紹介されている。  
+ここに載せているのはあくまでプログラミングの一例です。他にも方法がありますので、色々と比較をしてご利用ください。
