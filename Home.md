@@ -1,8 +1,12 @@
-## cocos2d-xについての知識がない状態から作成までに調べた事のまとめ
+# cocos2d-x
+cocos2d-xについての知識がない状態から作成までに調べた事のまとめ
+
+* **公式ホームページ**  
+https://cocos2d-x.org/
 
 ***
 
-### Cocos2d-x
+## Cocos2d-x
 プロジェクトで利用しているCocos2d-xというゲーム開発用フレームワークについて  
 
 * [Cocos2d-xとは](https://github.com/nekoharuyuki/Study-cocos2d/wiki/Cocos2d-x%E3%81%A8%E3%81%AF)
